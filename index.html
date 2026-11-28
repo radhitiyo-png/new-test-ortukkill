@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#FAF9F7" />
+    <link rel="icon" href="/favicon.ico" />
+    <title>ORTUKILL KEDIRI — ATLAS AMER KEDIRI Ecosystem</title>
+    <meta
+      name="description"
+      content="Ekosistem digital terpadu ORTUKILL KEDIRI (Orang Tua Keliling Kediri - ATLAS AMER KEDIRI): katalog menu & pesan antar WhatsApp 24 jam, kalkulator ongkir radius 10km, studio cetak menu, serta sistem kasir POS, stok, analitik, dan keuangan terintegrasi Google Sheets."
+    />
+    <meta property="og:title" content="ORTUKILL KEDIRI — ATLAS AMER KEDIRI Ecosystem" />
+    <meta
+      property="og:description"
+      content="Pesan minuman favoritmu 24 jam di Kediri dengan gratis ongkir radius 10km, langsung ke WhatsApp & terintegrasi penuh dengan sistem POS ORTUKILL."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+      crossorigin="anonymous"
+    />
+    <script>
+      (function () {
+        try {
+          if (localStorage.getItem('ortukill_theme') === 'dark') {
+            document.documentElement.classList.add('dark');
+            var m = document.querySelector('meta[name="theme-color"]');
+            if (m) m.setAttribute('content', '#0F0B0D');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-[#FAF9F7] dark:bg-[#0F0B0D] text-[#181314] dark:text-[#F7F3F1] antialiased selection:bg-[#8B1528] selection:text-white transition-colors duration-200">
+    <div id="root"></div>
+    <script type="module" crossorigin="anonymous" src="/src/main.tsx"></script>
+  </body>
+</html>

@@ -1,0 +1,6 @@
+{
+  "name": "ORTUKILL KEDIRI — ATLAS AMER KEDIRI Ecosystem",
+  "description": "Ekosistem digital terpadu ORTUKILL KEDIRI (Orang Tua Keliling Kediri - ATLAS AMER KEDIRI): katalog menu & pesan antar WhatsApp 24 jam, kalkulator ongkir radius 10km, studio cetak menu, serta sistem kasir POS, stok, analitik, dan keuangan terintegrasi Google Sheets.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
